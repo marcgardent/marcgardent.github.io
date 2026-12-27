@@ -1,5 +1,5 @@
 @charset "UTF-8";
-@import 'https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Roboto:wght@400;700;900&family=Share+Tech+Mono&display=swap';
+@import 'https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Roboto:wght@400;700;900&family=Share+Tech+Mono&display=swap';
 .h-layout {
   width: 100%;
   display: flex;
@@ -162,7 +162,8 @@ blockquote {
     display: inline; }
 
 .note {
-  font-family: "Permanent Marker", cursive; }
+  font-family: "Caveat", cursive;
+  font-weight: 700; }
 
 section {
   page-break-inside: avoid; }
@@ -188,8 +189,8 @@ section {
   border-radius: 4pt;
   padding: 4pt; }
   .introduction .position .noun {
-    font-family: "Permanent Marker", cursive;
-    font-weight: normal;
+    font-family: "Caveat", cursive;
+    font-weight: 700;
     color: yellow;
     padding-left: 8pt; }
 .introduction .logo {
@@ -253,7 +254,8 @@ section.mission {
       section.mission .annotation-box {
         flex: 0 0 60pt; } }
     section.mission .annotation-box .xp {
-      font-family: "Permanent Marker", cursive;
+      font-family: "Caveat", cursive;
+      font-weight: 700;
       margin-top: 16pt;
       padding: 8pt;
       border-radius: 4pt;
