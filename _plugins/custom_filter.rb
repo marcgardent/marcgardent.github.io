@@ -26,7 +26,7 @@ module Jekyll::CustomFilter
       mounths=((days%365)/30.5).round
       ret = ""
       if years > 0 
-        ret += years.to_s + " ans"
+        ret += years.to_s + (years > 1 ? " ans" : " an")
       end
       if mounths > 0 and years > 0 
         ret += "<br/>"
@@ -34,6 +34,7 @@ module Jekyll::CustomFilter
       if mounths > 0
         ret += mounths.to_s  + " mois" 
       end
+      ret
     end
   end
 

@@ -4,7 +4,7 @@
     <div class="hole"><svg>
         <circle /></svg></div>
     <div>
-      {{ mission.start_date | duration: mission.end_date }}
+      {% assign today = site.time | date: "%Y-%m-%d" %}{% assign end_date = mission.end_date | default: today %}{{ mission.start_date | duration: end_date }}
     </div>
     {% for skill in mission.skills %}
     <div>

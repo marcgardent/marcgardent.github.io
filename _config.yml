@@ -14,5 +14,5 @@ sass:
 # Customise atom feed settings (this is where Jekyll-Feed gets configuration information)
 
 title:		           "Marc Gardent"
-description:	       "Présentation de mes réalisations"
+description:	       "CTO à temps partagé à Lyon : je prends la responsabilité technique de votre application métier, 10 jours par mois."
 author:              "Marc Gardent"

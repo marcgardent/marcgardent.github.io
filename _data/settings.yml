@@ -1,6 +1,6 @@
 
 seo:
-  description: Marc Gardent
+  description: "CTO à temps partagé à Lyon : je prends la responsabilité technique de votre application métier, 10 jours par mois."
 
 social:
 - {icon: 'linkedin', link: 'https://linkedin.com/in/marcgardent'}
@@ -15,25 +15,30 @@ tech:
 
 paragraphs:
   vision: |
-    J'ai une bonne capacité de projection et d'abstraction. Je suis disponible sur Lyon et en distantiel.
+    Votre application métier est essentielle à votre activité, mais personne n'en est vraiment responsable techniquement ? **Je prends ce rôle, 10 jours par mois**, répartis selon vos besoins.
 
-    contactez-moi sur [linkedin @MarcGardent](https://linkedin.com/in/marcgardent) pour partager vos besoins `DevOps`, `Backend` et `Frontend`.
+    J'ai plus de 15 ans d'expérience sur des systèmes critiques : SNCF, santé, banque, assurance. Basé à Lyon, je travaille en télétravail, avec des déplacements possibles.
 
-    Nous construirons les meilleures solutions ensemble!
+    Décrivez-moi votre situation en trois lignes sur [LinkedIn](https://linkedin.com/in/marcgardent) ou sur [Malt](https://www.malt.fr/profile/marcgardent), je vous réponds sous 24 h.
 
-  devops: |
-    Mon expérience chez **Tessi** m'a ouvert les portes à une pratique du développement proche de la production.
-    Ce goût pour la partie infrastructure m'a amené chez **Esker** dans l'équipe de création des environnements `Azure`.
+  architecture: |
+    Je me porte garant de la qualité logicielle, de la sécurité, des performances et des évolutions de votre application.
 
-    `Azure`, `Terraform`, `Ansible`, `Chef`, `AzureDevOps`, `Jenkins`, `Prometheus`, `Git`.
-  frontend: |
-    J'aime travailler sur les différentes technologies web. Et j'ai une attention particulière pour `Angular2+` dans mes projets personnels.
+    Je reprends aussi les vieux logiciels que plus personne ne maîtrise : inventaire, stabilisation, migration.
 
-    `Angular2+`, `CSS`, `HTML`, `DotNetCore`.
-  backend: |
-    De la première ligne de code jusqu'à la mise en production, j'ai créé une plateforme de traitement de document multi-tenant et scalable chez **Tessi**. Et je suis prêt à recommencer!
+    `C# .NET`, `Node.js`, `GraphQL`, `PostgreSQL`, `SQL Server`, `Elasticsearch`.
+  mco: |
+    Mon engagement ne s'arrête pas à la livraison : j'assure le maintien en condition opérationnelle.
 
-    `RabbitMQ`, `C# .NET`, `NHibernate`, `PostGreSQL`, `Elastic-Search`.
+    Surveillance, mises à jour, correctifs et sécurité, pour que votre produit tourne jour après jour.
+
+    `Azure`, `Linux`, `Terraform`, `Ansible`, `Azure DevOps`, `Git`.
+  produit: |
+    Je travaille l'expérience utilisateur au même niveau que le code.
+
+    Chez **Flank**, dont je suis associé, j'ai aussi mis en place un assistant IA connecté à nos outils. Rien ne part sans validation humaine.
+
+    `Angular`, `Cypress`, `MCP`.
 
 diploma:
   - title: Degree of Bachelor of science with distinction (Licence)

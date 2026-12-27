@@ -1,26 +1,26 @@
 <section class="introduction">
     <div class="v-layout">
-        <img class="logo" src="/assets/img/mg-cap-ico.svg" alt="logo"/>
+        <img class="logo photo" src="/assets/img/marc-gardent.webp" width="400" height="400" alt="Marc Gardent"/>
         <div class="name">Marc Gardent</div>
         <div class="position">
-            <span class="noun">Tech lead C# dotnet</span>
-            <span>DevOps</span>
+            <span class="noun">CTO à temps partagé</span>
+            <span>Applications métier</span>
             </div>
         <div class="compress h-layout">
-            <div class="column">{% include skill-logo.html name="Backend" %}
-                {{site.data.settings.paragraphs.backend| markdownify}}
+            <div class="column">{% include skill-logo.html name="Backend" label="Architecture" %}
+                {{site.data.settings.paragraphs.architecture| markdownify}}
             </div>
             <div class="gap"></div>
-            <div class="column">{% include skill-logo.html name="DevOps" %}
-                {{site.data.settings.paragraphs.devops| markdownify}}
+            <div class="column">{% include skill-logo.html name="DevOps" label="Exploitation" %}
+                {{site.data.settings.paragraphs.mco| markdownify}}
             </div>
             <div class="gap"></div>
-            <div class="column">{% include skill-logo.html name="Frontend" %}
-                {{site.data.settings.paragraphs.frontend| markdownify}}
+            <div class="column">{% include skill-logo.html name="Frontend" label="Produit" %}
+                {{site.data.settings.paragraphs.produit| markdownify}}
             </div>
         </div>
         <div class="box h-layout">
-            {% include skill-logo.html name="Team" %}
+            {% include skill-logo.html name="Team" label="Offre" %}
             <div class="target">
                 {{site.data.settings.paragraphs.vision| markdownify}}
             </div>

@@ -194,6 +194,11 @@ section {
     padding-left: 8pt; }
 .introduction .logo {
   width: 64pt; }
+.introduction .photo {
+  width: 112pt;
+  height: auto;
+  border-radius: 50%;
+  margin-top: 8pt; }
 .introduction .skill {
   font-size: 24pt; }
 .introduction .target {

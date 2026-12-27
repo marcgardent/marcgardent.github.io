@@ -8,7 +8,7 @@
     </div>
     <div class="v-layout">
       <img src="/assets/img/calendar-ico.svg" alt="Période" />
-      <div>{{ mission.start_date| date: "%m/%Y" }} - {{ mission.end_date| date: "%m/%Y" }}</div>
+      <div>{{ mission.start_date| date: "%m/%Y" }} - {% if mission.end_date %}{{ mission.end_date| date: "%m/%Y" }}{% else %}aujourd'hui{% endif %}</div>
     </div>
     <div class="v-layout">
       <img src="/assets/img/Team-ico.svg" alt="Équipe" />
